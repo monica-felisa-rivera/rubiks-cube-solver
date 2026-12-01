@@ -1,0 +1,17 @@
+# solver run outputs
+out/
+output/
+*.out
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Node
+node_modules/
+
+# editor / OS
+.DS_Store
+*.swp
